@@ -1,10 +1,18 @@
-I know it's annoying having to sign up for yet another service, but I hope that you'll like the app enough to think it's worth it 😁   
-You do NOT need the paid API to use my app; A free API key will work just fine. 
+## I know it's frustrating to sign up for another service...  
+Hopefully you'll think my app is worth it! 😁  
+You **do not** need the paid OpenWeatherMap API to use 12Bar. The free API will work; it's the one I use!
 
-1. Head over to OpenWeatherMap and sign up for an account  
-https://home.openweathermap.org/users/sign_up
+### 1. Go to OpenWeatherMap and sign up for an account:  
+https://openweathermap.org/users/sign_up
 
-2. Head to your API keys page to get your key  
-https://home.openweathermap.org/api_keys
+### 2. Head to the API page and copy your key!  
+You're given a 'Default' key when you create your account, so you can use that in the app!  
+https://home.openweathermap.org/api_keys  
 
-3. Copy your key
+### 3. Paste it in the app!  
+The app will prompt you to enter the key if you haven't before, and will save automatically to the app!  
+**Nothing is sent to me (Futur3Sn0w) or anyone else. Your API and location data stay WITH YOU!\***  
+*\*\(and OpenWeatherMap of course)*
+
+---
+*images coming soon*
